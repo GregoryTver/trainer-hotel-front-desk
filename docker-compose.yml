@@ -1,0 +1,9 @@
+# Запуск:  docker compose up -d --build   → тренажёр на http://localhost:8099
+# Остановка: docker compose down
+services:
+  web:
+    build: .
+    container_name: trainer-front-desk-checkin
+    ports:
+      - "8099:80"
+    restart: unless-stopped
